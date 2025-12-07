@@ -1,0 +1,7 @@
+project_id = "pbaoxrwvqkogvpgksuks"
+
+[functions.create-pix-payment]
+verify_jwt = false
+
+[functions.create-evopay-pix-payment]
+verify_jwt = false
